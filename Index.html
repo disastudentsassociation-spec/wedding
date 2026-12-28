@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wedding Invitation</title>
+<style>
+body{margin:0;font-family:Georgia,serif;background:#0b3d2e;color:#f5e6b8;text-align:center}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:30px 20px;box-sizing:border-box}
+.arch{border:2px solid #c9a227;border-radius:200px 200px 20px 20px;padding:50px 25px;max-width:420px;width:100%}
+h1{font-size:42px;margin:10px 0;color:#fff} .weds{letter-spacing:6px;color:#c9a227}
+.btn{background:#c9a227;color:#0b3d2e;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;margin-top:20px}
+#count{font-size:28px;color:#fff;margin-top:20px}
+</style></head><body>
+<section><div class="arch">
+<p>بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</p>
+<p>﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا ﴾<br>الروم · ٢١</p>
+<h1>Groom Name</h1><p class="weds">WEDS</p><h1>Bride Name</h1>
+<p>Monday · 21 September 2026 · 11 AM</p>
+<div id="count"></div>
+</div></section>
+<section><h2>Our Special Day</h2>
+<h3>Nikah</h3><p>Monday · 21 September 2026<br>11:00 AM<br>Masjid Name</p>
+<a class="btn" href="https://maps.google.com">Open Location</a>
+<h3 style="margin-top:50px">Reception</h3><p>Monday · 21 September 2026<br>4:00 PM<br>Auditorium Name, Place</p>
+<a class="btn" href="https://maps.google.com">Open Location</a></section>
+<section><h2>RSVP</h2><p>We would be honoured to have you with us</p>
+<a class="btn" href="https://wa.me/919999999999?text=Assalamu%20Alaikum,%20I%20will%20attend%20In%20Sha%20Allah">Confirm Your Presence</a>
+<p style="margin-top:40px">بَارَكَ اللهُ لَكُمَا، وَبَارَكَ عَلَيْكُمَا، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+</section>
+<script>
+const target=new Date("2026-09-21T11:00:00");
+setInterval(()=>{let d=target-new Date();if(d<0)d=0;
+let days=Math.floor(d/864e5),h=Math.floor(d/36e5)%24,m=Math.floor(d/6e4)%60,s=Math.floor(d/1e3)%60;
+document.getElementById("count").textContent=days+" Days : "+h+" Hours : "+m+" Min : "+s+" Sec";},1000);
+</script></body></html>
